@@ -5,8 +5,8 @@ local colors = require("modules.color")
 
 hl.config({
   general = {
-    gaps_in = 10,
-    gaps_out = 20,
+    gaps_in = 20,
+    gaps_out = 30,
     border_size = 2,
 
     snap = {
@@ -24,18 +24,18 @@ hl.config({
   },
 
   decoration = {
-    rounding = 5,
+    rounding = 0,
     rounding_power = 2.0,
-    active_opacity = 0.9,
-    inactive_opacity = 0.7,
+    active_opacity = 1.0,
+    inactive_opacity = 1.0,
 
     shadow = {
       enabled = true,
-      range = 20,
+      range = 3,
       render_power = 4,
       color = "#000000",
-      sharp = false,
-      offset = { 0, 0 },
+      sharp = true,
+      offset = { 12, 12 },
     },
 
     glow = {
@@ -47,11 +47,11 @@ hl.config({
 
     blur = {
       enabled = true,
-      size = 5,
-      passes = 4,
+      size = 3,
+      passes = 5,
       popups = true,
       popups_ignorealpha = 0.7,
-      vibrancy = 0.1696,
+      vibrancy = 0.16796,
     },
   },
 
