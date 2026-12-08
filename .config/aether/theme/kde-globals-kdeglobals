@@ -1,29 +1,29 @@
 [Colors:Window]
-ForegroundNormal=#c8c7c9
-BackgroundNormal=#242129
-DecorationHover=#956566
+ForegroundNormal=#c5c7cd
+BackgroundNormal=#18213a
+DecorationHover=#4c73b5
 
 [Colors:Button]
-ForeGroundNormal=#c8c7c9
-ForegroundActive=#c8c7c9
-BackgroundNormal=#242129
+ForeGroundNormal=#c5c7cd
+ForegroundActive=#c5c7cd
+BackgroundNormal=#18213a
 
 [Colors:Selection]
-ForegroundNormal=#242129
-BackgroundNormal=#956566
+ForegroundNormal=#18213a
+BackgroundNormal=#4c73b5
 
 [Colors:Tooltip]
-ForegroundNormal=#c8c7c9
-ForegroundInactive=#c8c7c9
-BackgroundNormal=#242129
+ForegroundNormal=#c5c7cd
+ForegroundInactive=#c5c7cd
+BackgroundNormal=#18213a
 
 [Colors:View]
-BackgroundNormal=#242129
-ForegroundNormal=#c8c7c9
-ForegroundLink=#c8c7c9
-ForegroundVisited=#c4646b
-ForegroundInactive=#c4646b
-DecorationHover=#956566
+BackgroundNormal=#18213a
+ForegroundNormal=#c5c7cd
+ForegroundLink=#c5c7cd
+ForegroundVisited=#0854cb
+ForegroundInactive=#0854cb
+DecorationHover=#4c73b5
 
 [Icons]
 Theme=breeze-dark
