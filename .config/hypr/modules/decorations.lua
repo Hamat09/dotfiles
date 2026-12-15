@@ -24,18 +24,18 @@ hl.config({
   },
 
   decoration = {
-    rounding = 0,
+    rounding = 5,
     rounding_power = 2.0,
-    active_opacity = 1.0,
-    inactive_opacity = 1.0,
+    active_opacity = 0.9,
+    inactive_opacity = 0.7,
 
     shadow = {
       enabled = true,
-      range = 3,
+      range = 20,
       render_power = 4,
       color = "#000000",
-      sharp = true,
-      offset = { 12, 12 },
+      sharp = false,
+      offset = { 0, 0 },
     },
 
     glow = {
