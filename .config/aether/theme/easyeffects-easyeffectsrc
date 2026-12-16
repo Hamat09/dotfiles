@@ -1,34 +1,34 @@
 [Colors:Button]
-BackgroundNormal=#161311
-ForeGroundNormal=#c5c4c3
-ForegroundActive=#c5c4c3
+BackgroundNormal=#21242e
+ForeGroundNormal=#c7c8ca
+ForegroundActive=#c7c8ca
 
 [Colors:Selection]
-BackgroundNormal=#c6a494
-ForegroundNormal=#161311
+BackgroundNormal=#93719a
+ForegroundNormal=#21242e
 
 [Colors:Tooltip]
-BackgroundNormal=#161311
-ForegroundInactive=#c5c4c3
-ForegroundNormal=#c5c4c3
+BackgroundNormal=#21242e
+ForegroundInactive=#c7c8ca
+ForegroundNormal=#c7c8ca
 
 [Colors:View]
-BackgroundNormal=#161311
-DecorationHover=#c6a494
-ForegroundInactive=#7980aa
-ForegroundLink=#c5c4c3
-ForegroundNormal=#c5c4c3
-ForegroundVisited=#7980aa
+BackgroundNormal=#21242e
+DecorationHover=#93719a
+ForegroundInactive=#a06d98
+ForegroundLink=#c7c8ca
+ForegroundNormal=#c7c8ca
+ForegroundVisited=#a06d98
 
 [Colors:Window]
-BackgroundNormal=#161311
-DecorationHover=#c6a494
-ForegroundNormal=#c5c4c3
+BackgroundNormal=#21242e
+DecorationHover=#93719a
+ForegroundNormal=#c7c8ca
 
 [Colors:Complementary]
-BackgroundNormal=#161311
-DecorationHover=#c6a494
-ForegroundNormal=#c5c4c3
+BackgroundNormal=#21242e
+DecorationHover=#93719a
+ForegroundNormal=#c7c8ca
 
 
 [UiSettings]

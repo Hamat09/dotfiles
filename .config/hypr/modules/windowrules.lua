@@ -38,6 +38,14 @@ hl.window_rule({
 })
 
 hl.window_rule({
+  name = "bluetui",
+  float = true,
+  size = { 1000, 800 },
+  dim_around = true,
+  match = { class = "kitty", title = "bluetui_tui_win" },
+})
+
+hl.window_rule({
   name = "btop",
   float = true,
   size = { 1000, 600 },
